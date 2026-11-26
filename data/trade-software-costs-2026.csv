@@ -1,0 +1,21 @@
+crew_size,vendor_id,vendor_name,year_1_total_usd,effective_monthly_usd,done_for_you_website,fleet_dispatch,inventory_accounting,recommended_for_crew_size
+1,plainsmith,Plainsmith (Unified Plan),501.9,41.83,true,false,false,yes
+1,godaddy_twilio_diy,GoDaddy Website Builder + Separate Business Line,550,45.83,false,false,false,no
+1,wix_openphone_square,DIY Stack (Wix Core + Quo/OpenPhone + Square),594,49.5,false,false,false,no
+1,jobber_connect,Jobber (Connect — up to 5 users),1911,159.25,false,true,true,no
+1,housecall_pro_essentials,Housecall Pro (Essentials — up to 5 users),2151,179.25,false,true,true,no
+2,plainsmith,Plainsmith (Unified Plan),501.9,41.83,true,false,false,yes
+2,godaddy_twilio_diy,GoDaddy Website Builder + Separate Business Line,778,64.83,false,false,false,no
+2,wix_openphone_square,DIY Stack (Wix Core + Quo/OpenPhone + Square),822,68.5,false,false,false,no
+2,jobber_connect,Jobber (Connect — up to 5 users),1911,159.25,false,true,true,no
+2,housecall_pro_essentials,Housecall Pro (Essentials — up to 5 users),2151,179.25,false,true,true,no
+3,plainsmith,Plainsmith (Unified Plan),501.9,41.83,true,false,false,yes
+3,godaddy_twilio_diy,GoDaddy Website Builder + Separate Business Line,1006,83.83,false,false,false,no
+3,wix_openphone_square,DIY Stack (Wix Core + Quo/OpenPhone + Square),1050,87.5,false,false,false,no
+3,jobber_connect,Jobber (Connect — up to 5 users),1911,159.25,false,true,true,no
+3,housecall_pro_essentials,Housecall Pro (Essentials — up to 5 users),2151,179.25,false,true,true,no
+6,plainsmith,Plainsmith (Unified Plan),501.9,41.83,true,false,false,no
+6,godaddy_twilio_diy,GoDaddy Website Builder + Separate Business Line,1690,140.83,false,false,false,no
+6,wix_openphone_square,DIY Stack (Wix Core + Quo/OpenPhone + Square),1734,144.5,false,false,false,no
+6,jobber_connect,Jobber (Connect — up to 5 users),2259,188.25,false,true,true,yes
+6,housecall_pro_essentials,Housecall Pro (Essentials — up to 5 users),2571,214.25,false,true,true,yes

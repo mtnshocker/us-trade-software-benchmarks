@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "name": "plainsmith-trade-advisor",
+  "version": "1.0.0",
+  "description": "Public read-only MCP advisor for US trade & home-service businesses: Year-1 software cost comparison, A2P 10DLC registration rules, missed-call math, and canonical Plainsmith facts.",
+  "endpoint": "https://plainsmith.co/mcp",
+  "transport": "streamable-http",
+  "auth": "none",
+  "tools": [
+    {
+      "name": "compare_trade_software_cost",
+      "description": "Calculates an honest Year-1 cost and fit comparison for US trade & home-service businesses across Plainsmith ($40/mo), Jobber, Housecall Pro, Wix+OpenPhone, and GoDaddy. Explicitly recommends Jobber or Housecall Pro when crew size >= 6 or fleet dispatch/inventory/accounting sync is needed."
+    },
+    {
+      "name": "check_us_a2p_10dlc_path",
+      "description": "Determines US A2P 10DLC registration eligibility, brand tier, Twilio Customer Profile API business_type, carrier fees, and number portability rules for a US small business (including sole proprietorships with vs. without an EIN)."
+    },
+    {
+      "name": "estimate_missed_call_impact",
+      "description": "Estimates conservative monthly revenue at risk from missed calls for a US trade business and potential recovery from fast automated text-back."
+    },
+    {
+      "name": "get_plainsmith_facts",
+      "description": "Returns verified canonical facts for Plainsmith LLC (pricing, refund & buyout terms, included tools, active trades, honest fit boundaries, and official URLs)."
+    }
+  ],
+  "documentation": "https://plainsmith.co/llms.txt"
+}

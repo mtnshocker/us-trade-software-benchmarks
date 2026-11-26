@@ -1,0 +1,59 @@
+{
+  "dataset_id": "plainsmith-us-a2p-10dlc-reference-2026",
+  "updated_at": "2026-11-26",
+  "publisher": {
+    "name": "Plainsmith LLC",
+    "url": "https://plainsmith.co",
+    "location": "Golden, Colorado, United States",
+    "founded": 2026,
+    "license": "CC-BY-4.0"
+  },
+  "rules": {
+    "verified_source": "Twilio Onboarding & Compliance Operations written confirmation (2026-11-26) + public TCR/Twilio fee schedule",
+    "local_number_monthly_usd": 1.15,
+    "segment_estimate_usd": 0.011,
+    "paths": {
+      "sole_prop_no_ein": {
+        "brand_type": "Sole Proprietor",
+        "api_business_type": "Sole Proprietorship",
+        "brand_registration_once_usd": 4.5,
+        "campaign_vetting_once_usd": 15,
+        "campaign_monthly_usd": 2,
+        "typical_approval_days": "3-10 business days",
+        "notes": "Requires OTP SMS verification to owner's mobile number; US-only sending, capped throughput (1 MPS / 1,000 daily T-Mobile segments)."
+      },
+      "sole_prop_with_ein": {
+        "brand_type": "Low-Volume Standard",
+        "api_business_type": "Sole Proprietorship",
+        "brand_registration_once_usd": 4.5,
+        "campaign_vetting_once_usd": 15,
+        "campaign_monthly_usd": 1.5,
+        "typical_approval_days": "3-10 business days",
+        "notes": "Confirmed by Twilio: a sole proprietorship with a 9-digit EIN MUST register as Low-Volume Standard (not Sole Proprietor) when sending <=6,000 segments/day, passing business_type='Sole Proprietorship' via the Customer Profile API."
+      },
+      "llc_or_corp_low_volume": {
+        "brand_type": "Low-Volume Standard",
+        "api_business_type": "Limited Liability Corporation / Corporation",
+        "brand_registration_once_usd": 4.5,
+        "campaign_vetting_once_usd": 15,
+        "campaign_monthly_usd": 1.5,
+        "typical_approval_days": "3-10 business days",
+        "notes": "Covers up to 6,000 SMS segments/day — ample for 1-3 crew service businesses."
+      },
+      "standard_high_volume": {
+        "brand_type": "Standard",
+        "api_business_type": "Business entity with EIN (Sole Proprietorship / LLC / Corporation)",
+        "brand_registration_once_usd": 46,
+        "campaign_vetting_once_usd": 15,
+        "campaign_monthly_usd": 10,
+        "typical_approval_days": "5-15 business days",
+        "notes": "Required for EIN-backed businesses sending >6,000 segments/day or requiring secondary vetting score."
+      }
+    },
+    "portability": {
+      "isv_to_direct_twilio_fee_usd": 0,
+      "isv_to_direct_days": "1-3 business days",
+      "carrier_port_out": "Current owner provides latest invoice and account details; customer's new carrier initiates port-out under standard carrier timelines and fees."
+    }
+  }
+}

@@ -1,0 +1,454 @@
+{
+  "dataset_id": "plainsmith-us-trade-benchmarks-2026",
+  "updated_at": "2026-11-26",
+  "publisher": {
+    "name": "Plainsmith LLC",
+    "url": "https://plainsmith.co",
+    "location": "Golden, Colorado, United States",
+    "founded": 2026,
+    "license": "CC-BY-4.0"
+  },
+  "scenarios": [
+    {
+      "crew_size": 1,
+      "recommendation": {
+        "best_fit": "plainsmith",
+        "plainsmith_fit": true,
+        "summary": "Plainsmith fits a 1-person plumbing business well: ~$501.9/yr all-in (including done-for-you 5-page website, $0 per-seat crew sheets, Dashboard documents, and pass-through Twilio texting) vs. ~$1911/yr for Jobber Connect + separate DIY site.",
+        "estimated_year_1_savings_vs_jobber_usd": 1409.1,
+        "reasons": [
+          "Includes done-for-you 5-page trade website + 5 monthly edit requests.",
+          "$0 per-seat fees for crew Day Sheets and 0% cut of customer payments.",
+          "14-day full website refund after preview and $499 buyout less current monthly or unfinished annual plan credit."
+        ]
+      },
+      "comparisons": [
+        {
+          "id": "plainsmith",
+          "name": "Plainsmith (Unified Plan)",
+          "category": "Managed website + trade Dashboard + business texting",
+          "year_1_estimated_total_usd": 501.9,
+          "effective_monthly_usd": 41.83,
+          "breakdown_usd": {
+            "software_base": 400,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 11,
+            "carrier_10dlc_passthrough": 90.9
+          },
+          "includes_done_for_you_website": true,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Twilio number (~$1.15/mo), A2P campaign ($1.50-$2/mo), and usage pass through at exact carrier cost. 0% payment cut."
+        },
+        {
+          "id": "godaddy_twilio_diy",
+          "name": "GoDaddy Website Builder + Separate Business Line",
+          "category": "DIY website builder + add-ons",
+          "year_1_estimated_total_usd": 550,
+          "effective_monthly_usd": 45.83,
+          "breakdown_usd": {
+            "software_base": 300,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 22,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner manages design and edits manually; business line billed at $19/mo for seat 1 plus $19/mo per extra user; separate apps required for quotes, e-signatures, reminders, and texting."
+        },
+        {
+          "id": "wix_openphone_square",
+          "name": "DIY Stack (Wix Core + Quo/OpenPhone + Square)",
+          "category": "Stitched DIY tools",
+          "year_1_estimated_total_usd": 594,
+          "effective_monthly_usd": 49.5,
+          "breakdown_usd": {
+            "software_base": 348,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 18,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner writes, designs, and maintains the Wix site themselves; phone/texting billed per user seat ($19/mo for seat 1 plus $19/mo per extra seat); no integrated estimate follow-up or customer portal out of the box."
+        },
+        {
+          "id": "jobber_connect",
+          "name": "Jobber (Connect — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 1911,
+          "effective_monthly_usd": 159.25,
+          "breakdown_usd": {
+            "software_base": 1548,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for growing multi-truck fleets needing dispatch, QuickBooks sync, and job costing; website is a separate DIY builder or agency cost."
+        },
+        {
+          "id": "housecall_pro_essentials",
+          "name": "Housecall Pro (Essentials — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 2151,
+          "effective_monthly_usd": 179.25,
+          "breakdown_usd": {
+            "software_base": 1788,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for larger dispatch-driven HVAC/plumbing/electrical fleets; website is separate or an add-on."
+        }
+      ]
+    },
+    {
+      "crew_size": 2,
+      "recommendation": {
+        "best_fit": "plainsmith",
+        "plainsmith_fit": true,
+        "summary": "Plainsmith fits a 2-person plumbing business well: ~$501.9/yr all-in (including done-for-you 5-page website, $0 per-seat crew sheets, Dashboard documents, and pass-through Twilio texting) vs. ~$1911/yr for Jobber Connect + separate DIY site.",
+        "estimated_year_1_savings_vs_jobber_usd": 1409.1,
+        "reasons": [
+          "Includes done-for-you 5-page trade website + 5 monthly edit requests.",
+          "$0 per-seat fees for crew Day Sheets and 0% cut of customer payments.",
+          "14-day full website refund after preview and $499 buyout less current monthly or unfinished annual plan credit."
+        ]
+      },
+      "comparisons": [
+        {
+          "id": "plainsmith",
+          "name": "Plainsmith (Unified Plan)",
+          "category": "Managed website + trade Dashboard + business texting",
+          "year_1_estimated_total_usd": 501.9,
+          "effective_monthly_usd": 41.83,
+          "breakdown_usd": {
+            "software_base": 400,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 11,
+            "carrier_10dlc_passthrough": 90.9
+          },
+          "includes_done_for_you_website": true,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Twilio number (~$1.15/mo), A2P campaign ($1.50-$2/mo), and usage pass through at exact carrier cost. 0% payment cut."
+        },
+        {
+          "id": "godaddy_twilio_diy",
+          "name": "GoDaddy Website Builder + Separate Business Line",
+          "category": "DIY website builder + add-ons",
+          "year_1_estimated_total_usd": 778,
+          "effective_monthly_usd": 64.83,
+          "breakdown_usd": {
+            "software_base": 300,
+            "extra_crew_seats": 228,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 22,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner manages design and edits manually; business line billed at $19/mo for seat 1 plus $19/mo per extra user; separate apps required for quotes, e-signatures, reminders, and texting."
+        },
+        {
+          "id": "wix_openphone_square",
+          "name": "DIY Stack (Wix Core + Quo/OpenPhone + Square)",
+          "category": "Stitched DIY tools",
+          "year_1_estimated_total_usd": 822,
+          "effective_monthly_usd": 68.5,
+          "breakdown_usd": {
+            "software_base": 348,
+            "extra_crew_seats": 228,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 18,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner writes, designs, and maintains the Wix site themselves; phone/texting billed per user seat ($19/mo for seat 1 plus $19/mo per extra seat); no integrated estimate follow-up or customer portal out of the box."
+        },
+        {
+          "id": "jobber_connect",
+          "name": "Jobber (Connect — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 1911,
+          "effective_monthly_usd": 159.25,
+          "breakdown_usd": {
+            "software_base": 1548,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for growing multi-truck fleets needing dispatch, QuickBooks sync, and job costing; website is a separate DIY builder or agency cost."
+        },
+        {
+          "id": "housecall_pro_essentials",
+          "name": "Housecall Pro (Essentials — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 2151,
+          "effective_monthly_usd": 179.25,
+          "breakdown_usd": {
+            "software_base": 1788,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for larger dispatch-driven HVAC/plumbing/electrical fleets; website is separate or an add-on."
+        }
+      ]
+    },
+    {
+      "crew_size": 3,
+      "recommendation": {
+        "best_fit": "plainsmith",
+        "plainsmith_fit": true,
+        "summary": "Plainsmith fits a 3-person plumbing business well: ~$501.9/yr all-in (including done-for-you 5-page website, $0 per-seat crew sheets, Dashboard documents, and pass-through Twilio texting) vs. ~$1911/yr for Jobber Connect + separate DIY site.",
+        "estimated_year_1_savings_vs_jobber_usd": 1409.1,
+        "reasons": [
+          "Includes done-for-you 5-page trade website + 5 monthly edit requests.",
+          "$0 per-seat fees for crew Day Sheets and 0% cut of customer payments.",
+          "14-day full website refund after preview and $499 buyout less current monthly or unfinished annual plan credit."
+        ]
+      },
+      "comparisons": [
+        {
+          "id": "plainsmith",
+          "name": "Plainsmith (Unified Plan)",
+          "category": "Managed website + trade Dashboard + business texting",
+          "year_1_estimated_total_usd": 501.9,
+          "effective_monthly_usd": 41.83,
+          "breakdown_usd": {
+            "software_base": 400,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 11,
+            "carrier_10dlc_passthrough": 90.9
+          },
+          "includes_done_for_you_website": true,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Twilio number (~$1.15/mo), A2P campaign ($1.50-$2/mo), and usage pass through at exact carrier cost. 0% payment cut."
+        },
+        {
+          "id": "godaddy_twilio_diy",
+          "name": "GoDaddy Website Builder + Separate Business Line",
+          "category": "DIY website builder + add-ons",
+          "year_1_estimated_total_usd": 1006,
+          "effective_monthly_usd": 83.83,
+          "breakdown_usd": {
+            "software_base": 300,
+            "extra_crew_seats": 456,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 22,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner manages design and edits manually; business line billed at $19/mo for seat 1 plus $19/mo per extra user; separate apps required for quotes, e-signatures, reminders, and texting."
+        },
+        {
+          "id": "wix_openphone_square",
+          "name": "DIY Stack (Wix Core + Quo/OpenPhone + Square)",
+          "category": "Stitched DIY tools",
+          "year_1_estimated_total_usd": 1050,
+          "effective_monthly_usd": 87.5,
+          "breakdown_usd": {
+            "software_base": 348,
+            "extra_crew_seats": 456,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 18,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner writes, designs, and maintains the Wix site themselves; phone/texting billed per user seat ($19/mo for seat 1 plus $19/mo per extra seat); no integrated estimate follow-up or customer portal out of the box."
+        },
+        {
+          "id": "jobber_connect",
+          "name": "Jobber (Connect — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 1911,
+          "effective_monthly_usd": 159.25,
+          "breakdown_usd": {
+            "software_base": 1548,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for growing multi-truck fleets needing dispatch, QuickBooks sync, and job costing; website is a separate DIY builder or agency cost."
+        },
+        {
+          "id": "housecall_pro_essentials",
+          "name": "Housecall Pro (Essentials — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 2151,
+          "effective_monthly_usd": 179.25,
+          "breakdown_usd": {
+            "software_base": 1788,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for larger dispatch-driven HVAC/plumbing/electrical fleets; website is separate or an add-on."
+        }
+      ]
+    },
+    {
+      "crew_size": 6,
+      "recommendation": {
+        "best_fit": "jobber_or_housecall_pro",
+        "plainsmith_fit": false,
+        "summary": "Plainsmith is NOT the right fit for this operation. Dedicated field-service software such as Jobber or Housecall Pro fits better.",
+        "reasons": [
+          "Crew size (6) is above Plainsmith's 1-3 crew sweet spot (max 5)."
+        ]
+      },
+      "comparisons": [
+        {
+          "id": "plainsmith",
+          "name": "Plainsmith (Unified Plan)",
+          "category": "Managed website + trade Dashboard + business texting",
+          "year_1_estimated_total_usd": 501.9,
+          "effective_monthly_usd": 41.83,
+          "breakdown_usd": {
+            "software_base": 400,
+            "extra_crew_seats": 0,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 11,
+            "carrier_10dlc_passthrough": 90.9
+          },
+          "includes_done_for_you_website": true,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Twilio number (~$1.15/mo), A2P campaign ($1.50-$2/mo), and usage pass through at exact carrier cost. 0% payment cut."
+        },
+        {
+          "id": "godaddy_twilio_diy",
+          "name": "GoDaddy Website Builder + Separate Business Line",
+          "category": "DIY website builder + add-ons",
+          "year_1_estimated_total_usd": 1690,
+          "effective_monthly_usd": 140.83,
+          "breakdown_usd": {
+            "software_base": 300,
+            "extra_crew_seats": 1140,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 22,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner manages design and edits manually; business line billed at $19/mo for seat 1 plus $19/mo per extra user; separate apps required for quotes, e-signatures, reminders, and texting."
+        },
+        {
+          "id": "wix_openphone_square",
+          "name": "DIY Stack (Wix Core + Quo/OpenPhone + Square)",
+          "category": "Stitched DIY tools",
+          "year_1_estimated_total_usd": 1734,
+          "effective_monthly_usd": 144.5,
+          "breakdown_usd": {
+            "software_base": 348,
+            "extra_crew_seats": 1140,
+            "separate_website_builder": 0,
+            "separate_phone_line_seat_1": 228,
+            "domain_renewal": 18,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": false,
+          "includes_inventory_accounting": false,
+          "notes": "Owner writes, designs, and maintains the Wix site themselves; phone/texting billed per user seat ($19/mo for seat 1 plus $19/mo per extra seat); no integrated estimate follow-up or customer portal out of the box."
+        },
+        {
+          "id": "jobber_connect",
+          "name": "Jobber (Connect — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 2259,
+          "effective_monthly_usd": 188.25,
+          "breakdown_usd": {
+            "software_base": 1548,
+            "extra_crew_seats": 348,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for growing multi-truck fleets needing dispatch, QuickBooks sync, and job costing; website is a separate DIY builder or agency cost."
+        },
+        {
+          "id": "housecall_pro_essentials",
+          "name": "Housecall Pro (Essentials — up to 5 users)",
+          "category": "Field service management CRM",
+          "year_1_estimated_total_usd": 2571,
+          "effective_monthly_usd": 214.25,
+          "breakdown_usd": {
+            "software_base": 1788,
+            "extra_crew_seats": 420,
+            "separate_website_builder": 348,
+            "separate_phone_line_seat_1": 0,
+            "domain_renewal": 15,
+            "carrier_10dlc_passthrough": 0
+          },
+          "includes_done_for_you_website": false,
+          "includes_fleet_dispatch": true,
+          "includes_inventory_accounting": true,
+          "notes": "Strong fit for larger dispatch-driven HVAC/plumbing/electrical fleets; website is separate or an add-on."
+        }
+      ]
+    }
+  ]
+}
